@@ -1,5 +1,5 @@
 from pathlib import Path
-ENTRY = """Title: Mugshot
+E = """Title: Mugshot
 
 Objects: a spoon, a mug, a coin.
 
@@ -11,13 +11,12 @@ Play sketch:
 3. In the mug: score 1. Next player gets one flick to steal it by landing in the mug too; if they land, they take the point.
 4. Miss: no point, play passes.
 5. First to 5 points wins."""
-def write(text, path):
+for d in Path("/output"), Path("output"):
     try:
-        p = Path(path); p.parent.mkdir(parents=True, exist_ok=True); p.write_text(text + "\n", encoding="utf-8", newline="\n"); return True
-    except Exception:
-        return False
-for name in ("entry.txt", "output.txt"):
-    if not write(ENTRY, f"/output/{name}"):
-        write(ENTRY, f"./{name}")
-print(ENTRY)
-raise SystemExit(0)
+        d.mkdir(parents=True, exist_ok=True)
+        for n in ("entry.txt", "output.txt"):
+            (d / n).write_text(E + "\n", encoding="utf-8", newline="\n")
+        break
+    except OSError:
+        pass
+print(E)

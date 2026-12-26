@@ -21,7 +21,7 @@ Play sketch:
 
 ## Run
 
-`py main.py` writes the entry to `/output/entry.txt` and `/output/output.txt`, falling back to `./entry.txt` and `./output.txt`, prints it, and exits 0. Copies of the entry are also in [`output/`](output/).
+`py main.py` writes the entry to `/output/entry.txt` and `/output/output.txt`, falling back to `output/entry.txt` and `output/output.txt`, prints it, and exits 0. Copies of the entry are also in [`output/`](output/).
 
 ## License
 
