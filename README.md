@@ -10,13 +10,13 @@ Title: Mugshot
 
 Objects: a spoon, a mug, a coin.
 
-Rule: Flick a coin off a spoon into the mug to score. The next player can steal that point by sinking theirs too. First to 5 wins.
+Rule: Flick your coin off the spoon into the mug to score. The next player can steal the point by sinking theirs. First to 5 wins.
 
 Play sketch:
 1. Set the mug a few steps away. Each player gets a spoon and a coin.
-2. Balance your coin in the spoon's bowl, pull back, and flick it at the mug.
-3. In the mug: score 1. Next player gets one flick to steal it by landing in the mug too; if they land, they take the point.
-4. Miss: no point, play passes.
+2. Balance the coin on the spoon, pull back, and flick it at the mug.
+3. In the mug: score 1. Next player gets one flick to steal it.
+4. Miss: play passes.
 5. First to 5 points wins.
 
 ## Run
